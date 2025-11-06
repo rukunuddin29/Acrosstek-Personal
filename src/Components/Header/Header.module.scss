@@ -1,0 +1,836 @@
+.Header {
+  width: 100%;
+  height: 7.5rem;
+  display: flex;
+  align-items: center;
+  padding: 0 5rem 0 3.38rem;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--b3);
+  backdrop-filter: blur(25px);
+  background: var(--c5);
+  position: relative;
+  z-index: 1001;
+  @media (max-width: 631px) {
+    padding: 0 2rem 0 0.38rem;
+  }
+
+  // overflow: hidden;
+
+  .LeftWrapper {
+    display: flex;
+    align-items: center;
+    gap: 3.56rem;
+
+    img {
+      width: 13.375rem;
+      // height: 7.125rem;
+      flex-shrink: 0;
+      // object-fit: contain;
+      cursor: pointer;
+      transition: all 0.3s ease-in;
+      margin: 0 2rem;
+
+      @media (max-width: 631px) {
+        &.HideImg {
+          width: 14.375rem;
+        }
+      }
+
+      &:hover {
+        scale: 1.05;
+      }
+    }
+
+    nav {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 2rem;
+      position: relative;
+
+      @media (max-width: 631px) {
+        display: none;
+      }
+
+      &:after {
+        width: 1px;
+        height: 2.50019rem;
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: -2rem;
+        transform: translateY(-50%);
+        background: var(--b3);
+      }
+
+      a {
+        color: var(--c2);
+        font-size: 1.125rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.41994rem;
+        transition: all 0.3s ease-in-out;
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+        padding: 0.5rem 0.5rem;
+
+        &:hover {
+          transform: translateY(-0.2rem);
+  color: var(--c1);
+
+          svg {
+            path {
+              fill: var(--c1);
+            }
+          }
+        }
+
+        &.active {
+          color: var(--c1);
+        }
+      }
+
+.ForCompanies {
+  color: var(--c2);
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.41994rem;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  padding: 0.5rem 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  cursor: pointer;
+  
+
+  .Options {
+  
+    width: 150px; 
+    min-height: 0;
+    max-height: 0; 
+    
+    position: absolute;
+    top: calc(100% + 0.5rem); 
+    left: 50%;
+    transform: translateX(-50%);
+    backdrop-filter: blur(25px);
+    background: var(--c5);
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden; 
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0 1rem;
+    z-index: 100; 
+    border-radius: 0.5rem; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+    svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      flex-shrink: 0;
+      transition: all 0.3s ease-in-out;
+      transform: rotate(0deg);
+      
+      path {
+        transition: all 0.3s ease-in-out;
+      }
+    }
+
+    button {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      width: 100%;
+      text-align: left;
+      color: var(--c2);
+      font-size: 1.125rem;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.41994rem;
+      transition: all 0.3s ease-in-out;
+      text-decoration: none;
+      padding: 0.75rem 0; /* Consistent vertical padding */
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      border-radius: 0.25rem;
+
+      &:hover {
+        /* Remove transform to prevent jumping */
+        color: var(--c1);
+        background: rgba(255, 255, 255, 0.1);
+
+        svg path {
+          fill: var(--c1);
+        }
+      }
+    }
+  }
+
+  &:hover {
+    /* Remove scale to prevent jumping */
+    transform: translateY(-0.2rem);
+    color: var(--c1);
+
+    svg {
+      transform: rotate(0deg); 
+      
+      path {
+        fill: var(--c1);
+      }
+    }
+
+    .Options {
+      max-height: 300px; /* Set reasonable max-height */
+      opacity: 1;
+      visibility: visible;
+      padding: 1rem; /* Add vertical padding on open */
+    }
+  }
+
+  svg {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    path {
+      transition: all 0.3s ease-in-out;
+    }
+  }
+}
+
+.ForServices {
+  color: var(--c2);
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 400;
+ 
+  line-height: 1.41994rem;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  padding: 0.5rem 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  cursor: pointer;
+  z-index: 1;
+
+  .ServiceOptions {
+    min-width:700px ;
+    min-height: fit-content;
+    max-height: fit-content;
+    position: absolute;
+     margin-top: 1.1rem;
+    top: calc(100% + 0.5rem); 
+    left: 0; 
+    background-color:rgba(255, 255, 255, 0);
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0 1rem;
+    z-index: 10;
+    border-radius: 0.5rem;
+
+    button {
+      color: var(--c2);
+      font-size: 1.125rem;
+      font-weight: 400;
+      line-height: 1.42rem;
+      transition: all 0.3s ease-in-out;
+      padding: 0.75rem 0;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      width: 100%;
+      text-align: left;
+      border-radius: 0.25rem;
+
+      &:hover {
+        /* Remove scale and transform to prevent jumping */
+        color: var(--c1);
+        background: rgba(255, 255, 255, 0.1);
+
+        svg {
+          path {
+            fill: var(--c1);
+          }
+        }
+      }
+    }
+  }
+
+  &:hover {
+    /* Remove scale to prevent jumping */
+    transform: translateY(-0.2rem);
+    color: var(--c1);
+
+    svg {
+      transform: rotate(0deg);
+      
+      path {
+        fill: var(--c1);
+      }
+    }
+
+    .ServiceOptions {
+      max-height: 400px;
+      opacity: 1;
+      visibility: visible;
+      padding: 1rem;
+    }
+  }
+
+  svg {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    path {
+      transition: all 0.3s ease-in-out;
+    }
+  }
+}
+
+/* Add gap between navigation items to prevent hover conflicts */
+.navigation-container {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* Consistent gap between nav items */
+}
+
+/* Optional: Add a small delay to prevent accidental closing */
+.ForCompanies:hover .Options,
+.ForServices:hover .ServiceOptions {
+  transition-delay: 0.1s; /* Small delay before opening */
+}
+
+.ForCompanies .Options,
+.ForServices .ServiceOptions {
+  transition-delay: 0s; /* No delay when closing */
+}
+
+      .BlinkingBracket::before,
+      .BlinkingBracket::after {
+        content: "[";
+        position: absolute;
+        animation: blink 2s infinite;
+        color: inherit;
+      }
+
+      .BlinkingBracket::after {
+        content: "]";
+        right: -0.52em; /* Adjust based on font */
+      }
+
+      .BlinkingBracket::before {
+        left: -0.52em; /* Adjust based on font */
+      }
+
+      @keyframes blink {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0;
+        }
+      }
+
+.developer {
+  color: var(--c2);
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.4rem;
+  text-decoration: none;
+  padding: 0.5rem 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* Defines space between text and icon */
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+
+  svg {
+    width: 1.8rem; 
+    height: 1.5rem;
+    transition: all 0.3s ease-in-out;
+
+    path {
+      transition: all 0.3s ease-in-out;
+    }
+  }
+  .HoverBox {
+    height: 0rem;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    backdrop-filter: blur(25px);
+    background: var(--c5);
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 150px !important;
+
+    button {
+      color: var(--c2);
+      // color: red;
+      font-size: 1.2rem;
+      text-align: start;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.4rem;
+      text-decoration: none;
+      transition: all 0.3s ease-in-out;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      padding: 1rem 0;
+      margin-left: -1.5rem;
+
+      svg{
+        width: 1.2rem;
+        margin-right: 0.6rem;
+        height: 1.2rem;
+        transform: rotate(180deg);
+      }
+
+      &:hover {
+        transform: translateY(-0.2rem);
+        color: var(--c1);
+
+        svg {
+          path {
+            fill: var(--c1);
+
+          }
+        }
+      }
+    }
+  }
+
+  &:hover {
+    transform: translateY(-0.2rem);
+    color: var(--c1);
+
+    svg {
+      path {
+        fill: var(--c1);
+      }
+      rotate: -180deg;
+    }
+
+    .HoverBox {
+      width: 120%;
+      height: auto;
+      top: 100%;
+      opacity: 1;
+      padding-top: 1rem;
+    }
+  }
+
+  &.active {
+    svg {
+      rotate: -180deg;
+    }
+  }
+}
+
+    }
+
+    .MobileNav {
+      position: fixed;
+      z-index: 8;
+      top: 0;
+      right: 0;
+      display: none;
+      border: solid red;
+      z-index: 999999;
+      height: 58.1875rem;
+      height: 100dvh;
+      padding: 8.0625rem 4.125rem 5.0625rem 3.125rem;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      border-bottom: 0.488px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12.1875px);
+      // gap: 1rem;
+      border-radius: 3rem 0 0 3rem;
+      background: url("../../assets/image/Home2.webp");
+      background-size: cover;
+      
+      width: 0;
+      opacity: 0;
+      transform: translateX(20rem);
+      transition: all ease-in-out 0.3s;
+      transform-origin: right;
+
+      @media (max-width: 631px) {
+        display: inline-flex;
+      }
+
+      .MeetingButtonMob {
+        margin-top: auto;
+      }
+
+      i {
+        position: absolute;
+        top: 1.5rem;
+        left: 1.5rem;
+
+        transition: all ease 0.3s;
+
+        svg {
+          transform: rotate(180deg);
+        }
+
+        &:hover {
+          opacity: 0.9;
+          transform: scale(0.9);
+        }
+      }
+
+      &.Open {
+        opacity: 1;
+        width: auto;
+        transform: translateX(0);
+      }
+
+      img {
+        width: 17.375rem;
+        height: auto;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+        margin-bottom: 2rem;
+
+        &:hover {
+          scale: 1.05;
+        }
+      }
+
+      &:after {
+        width: 1px;
+        height: 2.50019rem;
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: -2rem;
+        transform: translateY(-50%);
+        background: var(--b3);
+      }
+
+      a {
+        color: var(--c11);
+        font-size: 1.525rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.41994rem;
+        transition: all 0.3s ease-in-out;
+        letter-spacing: 0.2rem;
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+        padding: 0.5rem 0.5rem;
+
+        display: flex;
+        padding: 1.225rem 1.375rem;
+        align-items: center;
+        gap: 0.75rem;
+        align-self: stretch;
+        border-radius: 0.625rem;
+        margin-bottom: 1rem;
+
+        svg {
+          height: 1.52rem;
+          width: 1.52rem;
+        }
+
+        &:hover {
+          scale: 1.05;
+          transform: translateY(-0.2rem);
+          color: var(--c1);
+
+          svg {
+            path {
+              stroke: var(--c1);
+            }
+          }
+        }
+
+        &.active {
+          color: var(--c2);
+          border-radius: 0.625rem;
+          background: var(
+            --Frame-1618873097,
+            linear-gradient(112deg, #f3721b 4.93%, #ff7236 256.79%)
+          );
+
+          svg {
+            path {
+              stroke: var(--c2);
+            }
+          }
+        }
+
+        &.HidedAnchor {
+          height: 0;
+          margin: 0;
+          padding: 0;
+          opacity: 0;
+          transition: all ease 0.3s;
+          transform-origin: top center;
+          &.Show {
+            position: static;
+            height: auto;
+            opacity: 1;
+            margin-bottom: 1rem;
+            padding: 1.225rem 1.375rem;
+          }
+        }
+      }
+
+      .developerH {
+        color: var(--c11);
+        font-size: 1.5125rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.41994rem;
+        transition: all 0.3s ease-in-out;
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+        // padding: 0.5rem 0.5rem;
+        padding: 1.225rem 1.375rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+        position: relative;
+        cursor: pointer;
+        letter-spacing: 0.2rem;
+        margin-bottom: 1rem;
+
+        &:hover {
+          scale: 1.05;
+          transform: translateY(-0.2rem);
+          color: var(--c1);
+
+          svg {
+            path {
+              fill: var(--c1);
+            }
+          }
+        }
+
+        svg {
+          height: 1.52rem;
+          width: 1.52rem;
+          transition: all 0.3s ease-in-out;
+          path {
+            transition: all 0.3s ease-in-out;
+          }
+        }
+
+        &.active {
+          svg {
+            rotate: 0deg;
+          }
+        }
+      }
+    }
+  }
+
+  .ButtonWrapper {
+    display: flex;
+    align-items: center;
+    gap: 1.44rem;
+
+    .BtnReqMeeting {
+      @media (max-width: 631px) {
+        display: none;
+      }
+    }
+    .language {
+      display: flex;
+      padding: 0.37rem 0.76rem 0.37rem 0.63rem;
+      justify-content: flex-end;
+      align-items: center;
+      // width: 8rem;
+      width: auto;
+      height: 2.3rem;
+      border-radius: 0.3rem;
+      background: transparent;
+      outline: none;
+      color: var(--c2);
+      font-size: 1rem;
+      // padding: 1rem;
+
+      @media (max-width: 931px) {
+        display: none;
+      }
+
+      option {
+        color: var(--c1);
+        background: var(--c4);
+        font-family: var(--f4);
+        font-size: 1rem;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.85vh; /* 142.857% */
+        text-align: center;
+        border-radius: 0.2rem;
+      }
+    }
+  }
+}
+
+.MobileNavFooter {
+  @media (min-width: 632px) {
+    display: none;
+  }
+  position: absolute;
+  bottom: 0;
+  height: 10rem;
+  // background-color: #f3721b;
+  z-index: 10;
+  width: 100%;
+  left: 0;
+  background-color: transparent;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding-bottom: 3rem;
+
+  a {
+    text-decoration: none;
+  }
+  // p {
+  // }
+
+  a,
+  p {
+    color: var(--c11);
+    font-family: var(--f1);
+    font-size: 1.4125rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.25rem; /* 142.857% */
+    letter-spacing: -0.0175rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    position: relative;
+
+    &.active {
+      color: var(--c1);
+      &::before {
+        content: "";
+        position: absolute;
+        bottom: -2rem;
+        width: 100%;
+        height: 0.7rem;
+        background-color: var(--c1);
+        border-radius: 0 0 1rem 1rem;
+      }
+      svg {
+        path {
+          stroke: var(--c1);
+        }
+      }
+    }
+
+    img {
+      height: 8rem;
+      width: 8rem;
+      border-radius: 50%;
+    }
+
+    svg {
+      height: 3rem;
+      width: 3rem;
+    }
+  }
+
+  .LanguageOptions {
+    position: relative;
+
+    &.Active {
+      .Lang {
+        transform: scale(1);
+        &:nth-child(2) {
+          top: -5rem;
+          right: 1rem;
+          background: var(--lg6);
+        }
+
+        &:nth-child(3) {
+          top: -7rem;
+          right: -3rem;
+          background: var(--lg5);
+          transition-duration: 0.4s;
+        }
+        &:nth-child(4) {
+          top: -4rem;
+          right: -6rem;
+          background: var(--lg4);
+          transition-duration: 0.5s;
+        }
+      }
+    }
+
+    .Lang {
+      position: absolute;
+      top: 0;
+      right: 0;
+      transform: scale(0);
+      padding: 1rem;
+      height: 4rem;
+      width: 4rem;
+      // background: transparent;
+      border-radius: 50%;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      color: var(--c2);
+      font-family: var(--f1);
+      font-size: 1.4125rem;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.25rem; /* 142.857% */
+      letter-spacing: -0.0175rem;
+
+      transition: all ease-in-out 0.3s;
+      transform-origin: center;
+    }
+  }
+}
+
+
+.HoverBox {
+  display: none;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+
+  &.active {
+    display: flex;
+  }
+}

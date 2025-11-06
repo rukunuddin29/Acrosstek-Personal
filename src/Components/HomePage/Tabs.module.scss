@@ -1,0 +1,204 @@
+.tabsSection {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background-image: url('../../assets/image/HomeHero.png');
+
+  @media (max-width: 631px) {
+    height: fit-content;
+    
+  }
+
+  .head {
+    @media (max-width: 631px) {
+      text-align: start;
+      font-size: 3rem;
+      margin: 0;
+      justify-content: start;
+      width: 60%;
+      margin-left: -17rem;
+    }
+  }
+
+  .para {
+    @media (max-width: 631px) {
+      font-size: 1.4rem;
+      color: #3D3D3D;
+      width: 98%;
+    }
+  }
+
+  .backgroundWrapper {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    .bgImage {
+      object-fit: cover;
+    }
+  }
+
+  .backgroundWrapper2 {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    .bgImage2 {
+      object-fit: cover;
+      opacity: 0.6;
+      width: 20rem !important;
+    }
+  }
+
+  .content {
+    position: relative;
+    z-index: 2; /* ensure image and content appear above backgrounds */
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+
+    @media (max-width: 631px) {
+      // border: solid red;
+    }
+
+    p {
+      margin-top: 1rem;
+    }
+
+    .tabList {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1.5rem;
+      width: 80%;
+      margin-top: 2rem;
+      margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+
+      @media (max-width: 631px) {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        justify-content: flex-start;
+        gap: 1rem;
+        width: 100%;
+        padding: 0 1rem;
+        border: none;
+      }
+
+      .tab {
+        padding: 1rem 2rem;
+        border-radius: 10px;
+        border: none;
+        background: rgb(245, 245, 245);
+        font-size: 1rem;
+        font-weight: 600;
+        color: #333;
+        cursor: pointer;
+        width: 16%;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(4px);
+        color: #3D3D3D;
+        flex-shrink: 0;
+
+        &:hover {
+          background: rgba(255, 255, 255, 0.95);
+        }
+
+        &.active {
+          background: #F67222;
+          color: #fff;
+          transform: scale(1.05);
+        }
+
+        @media (max-width: 631px) {
+          width: 40%;
+          scroll-snap-align: start;
+          font-size: 1.1rem !important;
+        }
+      }
+    }
+    .card {
+  width: 70%;
+  height: 35rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+  .left {
+    width: 50%;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+
+
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #333;
+    }
+  }
+
+  .right {
+    width: 50%;
+    position: relative;
+    height: 90%;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    border-radius: 20px;
+    margin: 1rem;
+    margin-top: 2rem;
+
+    .image {
+      border-radius: 20px;
+      object-fit: cover;
+      object-position: center;
+      border-left: 1px solid rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  @media (max-width: 1024px) {
+    width: 80%;
+    height: 30rem;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    width: 90%;
+    height: 50rem;
+
+    .left,
+    .right {
+      width: 90%;
+    }
+
+    .right {
+      height: 25rem; // fixed image height on mobile
+      padding: 1rem;
+      
+      
+    }
+
+    .image {
+      object-fit: cover;
+      border-left: none;
+    }
+  }
+}
+
+  }
+}

@@ -1,0 +1,233 @@
+.career {
+  height: 80vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-top: -4rem;
+
+  
+
+  .topSection {
+    height: 25rem;
+    background-image: url('../../assets/image/careerbg.png');
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5rem;
+    color: white;
+    position: relative; // important for the boxes to move outside relative to this
+
+    .left {
+      width: 75%;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: -4rem;
+      @media (max-width: 631px) {
+          height: 50rem;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+
+        
+      }
+      .tags {
+        width: fit-content;
+        padding: 0.5rem 1rem;
+        background: #ffffff1a;
+        border-radius: 20px;
+        @media (max-width: 631px) {
+          font-size: 1.5rem;
+          margin-top: -3rem;
+        }
+      }
+
+      h2 {
+        color: white;
+        @media (max-width: 631px) {
+          font-size: 2.8rem;
+        }
+      }
+
+      p {
+        font-size: 1.1rem;
+        // max-width: 600px;
+        @media (max-width: 631px) {
+          font-size: 1.4rem;
+          margin-bottom: 3rem;
+        }
+      }
+
+      .boxes {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        margin-top: 1rem;
+
+        position: absolute;
+        bottom: -20%; // moves the boxes 30% outside the section
+        left: 5rem;
+        width: 70%;
+        
+
+        .box {
+          background: rgb(253, 253, 253);
+          padding: 1rem;
+          border-radius: 12px;
+          height: 10rem;
+          width: 25rem;
+          text-align: center;
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+          color: #333;
+          @media (max-width: 631px) {
+            height: 15rem;
+            
+          }
+
+          .career1{
+            margin-top: -3rem;
+            margin-bottom: -3rem;
+          }
+
+          h3{
+            margin-top: 1rem ;
+
+          }
+          p{
+        
+            padding: 1rem;
+            font: 1.2rem;
+          }
+        }
+      }
+    }
+
+    .right {
+      width: 25%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10rem;
+      @media (max-width: 631px) {
+        display: none;
+      }
+      img {
+        width: 80%;
+        height: auto;
+        object-fit: contain;
+        @media (max-width: 631px) {
+          display: none;
+        }
+      }
+    }
+  }
+
+ .bottomSection {
+  height: 30rem;
+
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: transparent;
+  display: grid;
+    grid-template-columns: repeat(5, 1fr);
+   @media (max-width: 631px){
+    grid-template-columns: repeat(3, 1fr);
+    height: 40rem;
+    margin-top: 7rem;
+   }
+
+  .box {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    height: 10rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: 2px solid rgba(82, 82, 82, 0.149);
+    background: transparent;
+    text-align: center;
+    gap: 0.5rem;
+       @media (max-width: 631px){
+      height: 4rem !important;
+     }
+
+    .career1{
+      margin-top: -3rem;
+      border: solid red;
+    }
+    
+    &:last-child {
+      border-right: none;
+      @media (max-width: 631px){
+        margin-left: rem;
+        transform: translateX(80px);
+        
+      }
+    }
+     &:nth-last-child(2) {
+      
+      @media (max-width: 631px){
+        margin-left: rem;
+        transform: translateX(60px);
+        
+      }
+    } &:nth-last-child(3){
+      @media (max-width: 631px){
+        border-right: none;
+      }
+      
+    }
+    
+
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    p {
+      color: black;
+      font-size: 1rem;
+      max-width: 200px;
+    }
+
+    &:nth-child(1) h1 {
+        background: linear-gradient(112.12deg, #6548EE 4.93%, #FFFFFF 256.79%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    }
+    &:nth-child(2) h1 {
+      background: linear-gradient(105.66deg, #F3721B 4.46%, #FFFFFF 232.7%);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    }
+    &:nth-child(3) h1 {
+       background: linear-gradient(112.12deg, #2FBBE9 4.93%, #FFFFFF 256.79%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    }
+    &:nth-child(4) h1 {
+     background: linear-gradient(112.12deg, #6AC248 4.93%, #FFFFFF 256.79%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    }
+    &:nth-child(5) h1 {
+      background: linear-gradient(112.12deg, #F66957 4.93%, #FFFFFF 256.79%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    }
+  }
+}
+
+}

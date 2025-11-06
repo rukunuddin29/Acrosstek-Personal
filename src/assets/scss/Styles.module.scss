@@ -1,0 +1,43 @@
+.Wrapper {
+	width: 100%;
+	height: 100dvh;
+	position: relative;
+	z-index: 1;
+	overflow: hidden;
+	// display: flex;
+	// flex-direction: column;
+	// gap: 2rem;
+
+	.GlassBg {
+		width: 100%;
+		height: 2rem;
+		background-color: rgb(255, 255, 255, 0.2);
+		//   filter: blur(4px);
+		backdrop-filter: blur(20px);
+		//  filter: drop-shadow(0.35rem 0.35rem 0.4rem rgba(0, 0, 0, 0.5));
+
+		position: absolute;
+		top: 5.5rem;
+		z-index: 10;
+		transition: all ease-in-out 0.3s;
+
+		&.Show {
+			transform: translateY(2rem);
+		}
+	}
+
+	.InnerWrapper {
+		width: 100%;
+		height: calc(100dvh - 7.5rem);
+		overflow-y: scroll;
+
+		@media (max-width: 631px) {
+			height: calc(100dvh - 7.5rem - 10rem);
+			margin-bottom: 10rem;
+
+			&.FullHeight{
+				height: calc(100dvh - 7.5rem);
+			}
+		}
+	}
+}

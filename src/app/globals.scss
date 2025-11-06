@@ -1,0 +1,291 @@
+// // @import "tailwindcss";
+// @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+// @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: var(--f1);
+	scroll-behavior: smooth;
+	user-select: none;
+	
+
+	// @supports (-moz-appearance: none) {
+	// 	scrollbar-width: none;
+	// 	scrollbar-color: var(--c3) transparent;
+	// }
+
+	// &::-webkit-scrollbar {
+	// 	width: 0.4rem;
+	// }
+
+	// &::-webkit-scrollbar-thumb {
+	// 	cursor: pointer;
+	// 	border-radius: 1rem;
+	// 	background: var(--c1);
+	// }
+}
+html,
+body {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  
+}
+* {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+*::-webkit-scrollbar {
+  display: none;             /* Chrome, Safari, Opera */
+}
+
+.Toastify {
+	position: absolute;
+	z-index: 99999;
+	font-size: 16px;
+}
+#Body {
+	overflow-x: hidden;
+}
+
+input {
+	&::-webkit-outer-spin-button,
+	&::-webkit-inner-spin-button {
+		-webkit-appearance: none;
+		margin: 0;
+	}
+	&[type="date"]::-webkit-calendar-picker-indicator {
+		filter: invert(1);
+		cursor: pointer;
+	}
+	&[type="time"]::-webkit-calendar-picker-indicator {
+		filter: invert(1);
+		cursor: pointer;
+	}
+	&[type="number"] {
+		appearance: textfield;
+		-moz-appearance: textfield;
+	}
+}
+
+:root {
+	--f1: "Inter", sans-serif;
+	--f2: "Montserrat", sans-serif;
+	--f3: Prompt;
+	--f4: "Arial", sans-serif;
+	--f5: "Be Vietnam Pro", sans-serif;
+
+	// --f5: "Helvetica", "Arial", "sans-serif";
+	--f6: "Helvetica Neue", "Helvetica", "Arial", "sans-serif";
+
+	--c1: #fa6400;
+	--c1v2: #ca4615;
+	--c1v3: #fa640050;
+	--c2: #fff;
+	--c3: #3d3d3d;
+	--c4: #060606;
+	--c5: #21262d;
+	--c6: #999;
+	--c7: #edf1f3;
+	--c8: #2c2c2c;
+	--c9: #2f2f2f;
+	--c10: #313131;
+	--c11: #908d8d;
+	--c12: #32394e;
+	--c13: #f58d46;
+	--c14: #000;
+	--c15: #fbf6fc;
+	--c16: #fefefe;
+	--c17: #173b3f;
+	--c18: #f7f7f7;
+	--c19: #666;
+	--c20: #6e6e6e;
+	--c21: #51b27e;
+	--c22: #f58133;
+	--bms:#3BB19F;
+	--bmsSec:#ECF8F666;
+	--bmsText: #32394E;
+
+	--grad:linear-gradient(90deg, #55C5DE, #CC14FF);
+	--grad2:linear-gradient(118deg, #209E5D 6.97%, #27A1A7 50%, #074574 92.48%);
+	--grad3:linear-gradient(76deg, #2B68E3 48.29%, #A9C6FF 108.44%);
+
+	--b1: rgba(37, 46, 54, 0.5);
+	--b2: rgba(255, 255, 255, 0.06);
+	--b3: rgba(255, 255, 255, 0.1);
+	--b4: rgba(39, 48, 57, 0.5);
+	--b5: rgba(0, 0, 0, 0.5);
+	--b6: rgba(255, 255, 255, 0.02);
+	--b7: rgba(61, 61, 61, 0.56);
+	--b8: rgb(215 210 206 / 20%);
+	--b9: rgba(50, 57, 78, 0.8);
+
+	--lg1: linear-gradient(112deg, #f3721b 4.93%, #ffc097 256.79%);
+	--lg2: linear-gradient(112deg, #f3721b 63.27%, #ffc097 256.79%);
+	--lgL: linear-gradient(123deg, #ff6f31 0.75%, rgba(255, 255, 255, 0) 32.3%);
+	--lgR: linear-gradient(302deg, #f3721b 2.01%, rgba(255, 255, 255, 0) 35.01%);
+	--lg2L: linear-gradient(120deg, #ff621f 2.75%, rgba(255, 255, 255, 0) 33.21%);
+	--lg2R: linear-gradient(302deg, #ff621f 3.75%, rgba(255, 255, 255, 0) 33.88%);
+	--lg3: linear-gradient(175deg, #ff621f 0%, rgba(255, 255, 255, 0.25) 49.92%, #ff621f 100%);
+
+	--lg4: linear-gradient(112deg, #ffc734 4.93%, #fff 256.79%);
+	--lg5: linear-gradient(112deg, #6ac248 4.93%, #fff 256.79%);
+	--lg6: linear-gradient(112deg, #2fbbe9 4.93%, #fff 256.79%);
+	--lg7: linear-gradient(112deg, #f3721b 4.93%, #ff7236 256.79%);
+
+	--lg8:linear-gradient(106deg, #f3721b 4.46%, #fff 232.7%);
+
+	--rgb1: rgba(244, 123, 42, 0.05);
+	--rgb2: rgba(255, 255, 255, 0.05);
+	--rgb3: rgba(255, 187, 0, 0.151);
+	--rgb4: rgba(255, 98, 31, 0.5);
+
+	--Base_Font_Size: 100%;
+	font-size: var(--Base_Font_Size);
+}
+
+@media screen and (max-width: 1928px) {
+	:root {
+		--Base_Font_Size: 90%;
+	}
+}
+@media screen and (max-width: 1828px) {
+	:root {
+		--Base_Font_Size: 85%;
+	}
+}
+
+@media screen and (max-width: 1728px) {
+	:root {
+		--Base_Font_Size: 80%;
+	}
+}
+
+@media screen and (max-width: 1600px) {
+	:root {
+		--Base_Font_Size: 75%;
+	}
+}
+
+@media screen and (max-width: 1500px) {
+	:root {
+		--Base_Font_Size: 70%;
+	}
+}
+
+@media screen and (max-width: 1400px) {
+	:root {
+		--Base_Font_Size: 65%;
+	}
+}
+
+@media screen and (max-width: 1350px) {
+	:root {
+		--Base_Font_Size: 60%;
+	}
+}
+
+@media screen and (max-width: 1250px) {
+	:root {
+		--Base_Font_Size: 55%;
+	}
+}
+
+@media screen and (max-width: 1150px) {
+	:root {
+		--Base_Font_Size: 50%;
+	}
+}
+
+@media screen and (max-width: 1000px) {
+	:root {
+		--Base_Font_Size: 48%;
+	}
+}
+
+@media screen and (max-width: 820px) {
+	:root {
+		--Base_Font_Size: 44%;
+	}
+}
+
+@media screen and (max-width: 780px) {
+	:root {
+		--Base_Font_Size: 42%;
+	}
+}
+@media screen and (max-width: 631px) {
+	:root {
+		--Base_Font_Size: 60%;
+	}
+}
+
+@media screen and (max-width: 580px) {
+	:root {
+		--Base_Font_Size: 58%;
+	}
+}
+
+@media screen and (max-width: 530px) {
+	:root {
+		--Base_Font_Size: 55%;
+	}
+}
+
+@media screen and (max-width: 420px) {
+	:root {
+		--Base_Font_Size: 53%;
+	}
+}
+
+@media screen and (max-width: 400px) {
+	:root {
+		--Base_Font_Size: 50%;
+	}
+}
+@media screen and (max-width: 380px) {
+	:root {
+		--Base_Font_Size: 47%;
+	}
+}
+
+@media screen and (max-width: 360px) {
+	:root {
+		--Base_Font_Size: 45%;
+	}
+}
+@media screen and (max-width: 340px) {
+	:root {
+		--Base_Font_Size: 43%;
+	}
+}
+@media screen and (max-width: 320px) {
+	:root {
+		--Base_Font_Size: 40%;
+	}
+}
+@media screen and (max-width: 300px) {
+	:root {
+		--Base_Font_Size: 38%;
+	}
+}
+@media screen and (max-width: 280px) {
+	:root {
+		--Base_Font_Size: 35%;
+	}
+}
+@media screen and (max-width: 250px) {
+	:root {
+		--Base_Font_Size: 30%;
+	}
+}
+@media screen and (max-width: 220px) {
+	:root {
+		--Base_Font_Size: 25%;
+	}
+}

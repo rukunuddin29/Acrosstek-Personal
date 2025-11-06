@@ -1,0 +1,769 @@
+.Footer {
+	width: 100%;
+	background-image: url("../../assets/image/FooterBG.webp");
+	background-repeat: no-repeat;
+	background-size: cover;
+
+	.TopSection {
+		width: 100%;
+		height: 43rem;
+		display: flex;
+		flex-direction: column;
+
+		@media (max-width: 631px) {
+			height: auto;
+		}
+
+		.Top {
+			width: 100%;
+			padding: 5.75rem 19.75rem 0rem 18rem;
+			display: flex;
+			align-items: flex-start;
+			justify-content: space-between;
+
+			@media (max-width: 631px) {
+				padding: 3rem;
+				flex-direction: column;
+				gap: 1.5rem;
+				padding-bottom: 0;
+			}
+
+			.Text {
+				width: 42.22813rem;
+				color: var(--c2);
+				font-size: 3rem;
+				font-style: normal;
+				font-weight: 700;
+				line-height: 3.51rem;
+				letter-spacing: -0.125rem;
+
+				span {
+					color: var(--c1);
+				}
+			}
+		}
+
+		.Bottom {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: flex-end;
+			overflow: hidden;
+			padding-top: 11rem;
+
+			@media (max-width: 631px) {
+				padding-top: 9rem;
+			}
+
+			.CardWrapperOuter {
+				width: 79.25rem;
+				height: 25.375rem;
+				flex-shrink: 0;
+				margin-bottom: -6.68rem;
+				position: relative;
+
+				@media (max-width: 631px) {
+					width: 86%;
+					height: auto;
+				}
+
+				.img1 {
+					position: absolute;
+					top: 45%;
+					left: 0;
+					transform: translateX(-50%);
+					width: 3.66625rem;
+					height: 3.68831rem;
+					border-radius: 50%;
+					box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.25);
+					z-index: 2;
+				}
+
+				.img2 {
+					position: absolute;
+					top: -4.5rem;
+					left: 10%;
+					width: 3.375rem;
+					height: 3.42775rem;
+					border-radius: 50%;
+					z-index: 2;
+					box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.25);
+				}
+
+				.img3 {
+					position: absolute;
+					top: -6.25rem;
+					left: 50%;
+					width: 6.25rem;
+					height: 6.34775rem;
+					border-radius: 50%;
+					z-index: 2;
+					box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.25);
+				}
+
+				.img4 {
+					position: absolute;
+					top: 0;
+					right: 0;
+					transform: translateX(50%);
+					width: 6.25rem;
+					height: 6.34775rem;
+					border-radius: 50%;
+					z-index: 2;
+					box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.25);
+					@media (max-width: 631px) {
+						transform: translate(1rem, -2rem);
+					}
+				}
+
+				.CardWrapper {
+					width: 100%;
+					height: 100%;
+					border-radius: 1.81469rem;
+					box-shadow: 0px 4px 34px 0px rgba(0, 0, 0, 0.25);
+					padding: 2px;
+					z-index: 1;
+					position: relative;
+					overflow: hidden;
+
+					&::after {
+						content: "";
+						position: absolute;
+						top: 0;
+						left: 0;
+						width: 50%;
+						height: 100%;
+						background: var(--lgL);
+						z-index: -1;
+					}
+
+					&::before {
+						content: "";
+						position: absolute;
+						bottom: 0;
+						right: 0;
+						width: 50%;
+						height: 100%;
+						background: var(--lgR);
+						z-index: -1;
+					}
+
+					.CardWrapperInner {
+						width: 100%;
+						height: 100%;
+						position: relative;
+						background: var(--b4);
+						backdrop-filter: blur(150px);
+						border-radius: 1.81469rem;
+						z-index: 2;
+						padding: 4rem 2.8rem 0rem 2.19rem;
+
+						.CardTop {
+							width: 100%;
+							height: 7.25rem;
+							margin-bottom: 2.14rem;
+							display: flex;
+							align-items: center;
+							gap: 2rem;
+
+							@media (max-width: 631px) {
+								height: auto;
+								flex-direction: column;
+							}
+
+							.SkillsMobile {
+								width: 100%;
+								flex: 1;
+								min-height: 2rem;
+								display: none;
+								align-items: center;
+								column-gap: 1.6875rem;
+								row-gap: 0rem;
+								padding-left: 3rem;
+								color: var(--c2);
+								font-size: 1.375rem;
+								font-style: normal;
+								font-weight: 500;
+								line-height: 3.45519rem;
+								flex-wrap: wrap;
+
+								p {
+									padding: 0.58rem 1.5rem;
+									border-radius: 6.25rem;
+									background: var(--b2);
+									color: rgba(255, 255, 255, 0.7);
+									font-size: 1rem;
+									font-style: normal;
+									font-weight: 400;
+									line-height: 1.50144rem;
+									letter-spacing: 0.00925rem;
+									@media (max-width: 631px) {
+										font-size: 1.3125rem;
+									}
+								}
+
+								@media (max-width: 631px) {
+									display: inline-flex;
+								}
+							}
+
+							.CardTopLeft {
+								height: 100%;
+								display: flex;
+								align-items: center;
+								gap: 1.47rem;
+								flex: 1;
+								flex-shrink: 0;
+
+								img {
+									width: 7.25rem;
+									height: 100%;
+									border-radius: 50%;
+									flex-shrink: 0;
+
+									@media (max-width: 631px) {
+										aspect-ratio: 1/1;
+									}
+								}
+
+								.TopContentSection {
+									flex: 1;
+									display: flex;
+									flex-direction: column;
+									gap: 0.32rem;
+
+									.NameSection {
+										display: flex;
+										align-items: center;
+										gap: 2rem;
+
+										h2 {
+											color: var(--c2);
+											font-size: 1.89131rem;
+											font-style: normal;
+											font-weight: 500;
+											line-height: 4.00119rem;
+										}
+
+										p {
+											color: var(--c2);
+											font-size: 1rem;
+											font-style: normal;
+											font-weight: 400;
+											line-height: 150%;
+											display: flex;
+											align-items: center;
+											gap: 0.375rem;
+											@media (max-width: 631px) {
+												font-size: 1.3125rem;
+											}
+
+											svg {
+												width: 1.34375rem;
+												height: 1.34375rem;
+												color: var(--c2);
+											}
+										}
+									}
+
+									.DetailsSection {
+										width: 100%;
+										display: flex;
+										align-items: center;
+										gap: 1rem;
+
+										p {
+											// min-width: 13.7645rem;
+											height: 2.52175rem;
+											padding: 0 1.4rem;
+											border-radius: 10.50725rem;
+											background: var(--b2);
+											display: flex;
+											align-items: center;
+											justify-content: center;
+											gap: 1.05075rem;
+											color: var(--c2);
+											font-size: 1.26088rem;
+											font-style: normal;
+											font-weight: 400;
+											line-height: 4.00119rem;
+											@media (max-width: 631px) {
+												font-size: 1.3125rem;
+											}
+
+											@media (max-width: 631px) {
+												height: auto;
+												padding: 1rem;
+												line-height: 120%;
+												text-align: center;
+											}
+
+											svg {
+												width: 1.4475rem;
+												height: 1.4475rem;
+												flex-shrink: 0;
+												color: var(--c2);
+											}
+										}
+									}
+								}
+							}
+
+							.CardTopRight {
+								width: 31.6875rem;
+								color: var(--c2);
+								font-size: 1.125rem;
+								font-style: normal;
+								font-weight: 300;
+								line-height: 1.81469rem;
+							}
+						}
+
+						.CardBottom {
+							width: 100%;
+							flex: 1;
+							min-height: 2rem;
+							display: inline-flex;
+							align-items: center;
+							column-gap: 1.6875rem;
+							row-gap: 0rem;
+							padding-left: 9rem;
+							color: var(--c2);
+							font-size: 1.375rem;
+							font-style: normal;
+							font-weight: 500;
+							line-height: 3.45519rem;
+							flex-wrap: wrap;
+
+							@media (max-width: 631px) {
+								visibility: hidden;
+							}
+
+							p {
+								padding: 0.58rem 1.5rem;
+								border-radius: 6.25rem;
+								background: var(--b2);
+								color: rgba(255, 255, 255, 0.7);
+								font-size: 1rem;
+								font-style: normal;
+								font-weight: 400;
+								line-height: 1.50144rem;
+								letter-spacing: 0.00925rem;
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	.BottomSection {
+		width: 100%;
+		background: var(--b2);
+		backdrop-filter: blur(40px);
+		padding-top: 5.19rem;
+
+		@media (max-width: 631px) {
+			padding: 0;
+		}
+
+		.Row1 {
+			width: 100%;
+			padding: 0 11.8rem 0 9.19rem;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			padding-bottom: 1.56rem;
+			position: relative;
+
+			@media (max-width: 631px) {
+				padding: 3rem;
+				flex-direction: column;
+				align-items: flex-start;
+			}
+
+			&::after {
+				content: "";
+				width: 100%;
+				height: 1px;
+				position: absolute;
+				bottom: 0;
+				left: 0;
+				background: var(--lg1);
+			}
+
+			.Left {
+				display: flex;
+				align-items: center;
+				gap: 2.81rem;
+
+				img {
+					width: 14.375rem;
+					// height: 5.125rem;
+					// object-fit: contain;
+				}
+
+				p {
+					width: 15.64563rem;
+					color: var(--c2);
+					font-family: var(--f2);
+					font-size: 0.958rem;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 1.755rem;
+					letter-spacing: 0.0225rem;
+					opacity: 0.85;
+				}
+			}
+
+			.Right {
+				display: inline-flex;
+				align-items: center;
+				gap: 2.5rem;
+
+				a {
+					color: var(--c2);
+					font-size: 1.25rem;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 1.755rem;
+					text-decoration: none;
+					transition: all 0.3s ease-in-out;
+
+					@media (max-width: 631px) {
+						font-size: 1.3125rem;
+					}
+
+					&:hover {
+						color: var(--c1);
+					}
+				}
+
+				@media (max-width: 631px) {
+					display: none;
+				}
+			}
+		}
+
+		.Row2 {
+			width: 100%;
+			padding: 3.5rem 11.56rem 7.19rem 10.69rem;
+			display: inline-flex;
+			justify-content: space-between;
+			gap: 2rem;
+			position: relative;
+
+			@media (max-width: 631px) {
+				padding: 3rem;
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+				row-gap: 3rem;
+				padding-top: 9rem;
+			}
+
+			.FooterNav {
+				position: absolute;
+				top: 3rem;
+				left: 3rem;
+				display: none;
+
+				align-items: center;
+				gap: 2.5rem;
+
+				a {
+					color: var(--c2);
+					font-size: 1.25rem;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 1.755rem;
+					text-decoration: none;
+					transition: all 0.3s ease-in-out;
+
+					&:hover {
+						color: var(--c1);
+					}
+				}
+
+				@media (max-width: 631px) {
+					display: inline-flex;
+					font-size: 1.425rem;
+				}
+			}
+			&::after {
+				content: "";
+				width: 100%;
+				height: 1px;
+				position: absolute;
+				bottom: 0;
+				left: 0;
+				background: var(--b2);
+			}
+
+			.col {
+				display: flex;
+				flex-direction: column;
+				gap: 1.25rem;
+
+				@media (max-width: 631px) {
+					position: relative;
+				}
+
+				a {
+					color: var(--c2);
+					font-size: 1.125rem;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 1.49625rem; /* 133% */
+					letter-spacing: 0.03375rem;
+					text-decoration: none;
+					transition: all 0.2s ease-in-out;
+
+					@media (max-width: 631px) {
+						font-size: 1.2125rem;
+					}
+
+					&:hover {
+						color: var(--c1);
+					}
+				}
+
+				@media (max-width: 631px) {
+					&:nth-child(6) {
+						&::after {
+							display: none;
+						}
+					}
+					&::after {
+						content: "";
+						position: absolute;
+						bottom: -1.7rem;
+						height: 0.4rem;
+						border-radius: 0.4rem;
+						width: 80%;
+						background-color: var(--c1);
+						box-shadow: 0px 7.977px 14.885px 0px rgba(0, 0, 0, 0.08);
+						backdrop-filter: blur(75px);
+					}
+				}
+			}
+
+			.SocialIconsMob {
+				display: none;
+
+				@media (max-width: 631px) {
+					// display: grid;
+					// grid-template-columns: repeat(2,1fr);
+					// gap: 1.2rem;
+					width: 90%;
+					display: flex;
+					align-items: center;
+					justify-content: space-around;
+					gap: 1rem;
+					flex-wrap: wrap;
+				}
+
+				.Icon {
+					width: 4.5rem;
+					height: 4.5rem;
+					border-radius: 50%;
+					background: var(--b3);
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					cursor: pointer;
+					transition: all 0.3s ease-in-out;
+
+					&:hover {
+						background: var(--b2);
+					}
+
+					svg {
+						width: 2.25rem;
+						height: 2.25rem;
+						color: var(--c2);
+					}
+				}
+			}
+		}
+
+		.Row3 {
+			width: 100%;
+			padding: 4.6rem 11rem;
+			display: inline-flex;
+			justify-content: space-between;
+			gap: 5rem;
+			position: relative;
+
+			@media (max-width: 631px) {
+				padding: 3rem;
+				flex-wrap: wrap;
+				justify-content: center;
+				gap: 1.5rem;
+			}
+
+			&::after {
+				content: "";
+				width: 100%;
+				height: 1px;
+				position: absolute;
+				bottom: 0;
+				left: 0;
+				background: var(--lg1);
+			}
+
+			.col {
+				display: flex;
+				align-items: center;
+				gap: 1.1rem;
+
+				@media (max-width: 631px) {
+					&:nth-child(1) {
+						width: 100%;
+						justify-content: center;
+					}
+				}
+
+				.icon {
+					width: 4.2rem;
+					height: 4.2rem;
+					flex-shrink: 0;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					background: var(--lg1);
+					border-radius: 50%;
+
+					svg {
+						width: 2.4rem;
+						height: 2.4rem;
+						color: var(--c2);
+					}
+				}
+
+				.text {
+					display: flex;
+					flex-direction: column;
+					gap: 0.35rem;
+
+					h6 {
+						color: var(--c2);
+						font-size: 0.97469rem;
+						font-style: normal;
+						font-weight: 300;
+						line-height: 1.71094rem;
+
+						@media (max-width: 631px) {
+							font-size: 1.097469rem;
+						}
+					}
+
+					h5 {
+						color: var(--c2);
+						font-size: 1.42581rem;
+						font-style: normal;
+						font-weight: 500;
+						line-height: 1.71094rem;
+
+						@media (max-width: 631px) {
+							font-size: 1.2rem;
+						}
+					}
+				}
+			}
+		}
+
+		.Row4 {
+			width: 100%;
+			padding: 1.25rem 10.5rem 1.56rem 11rem;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+
+			@media (max-width: 631px) {
+				padding: 3rem;
+				flex-direction: column;
+				align-items: flex-start;
+				padding-bottom: 5rem;
+			}
+
+			.Right {
+				display: inline-flex;
+				align-items: flex-start;
+				gap: 1.75rem;
+
+				@media (max-width: 631px) {
+					width: 100%;
+					flex-wrap: wrap;
+					justify-content: center;
+				}
+				a {
+					color: var(--c2);
+					font-size: 1rem;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 1.25rem;
+					text-decoration: none;
+					transition: all 0.2s ease-in-out;
+
+					@media (max-width: 631px) {
+						font-size: 1.3125rem;
+					}
+
+					&:hover {
+						color: var(--c1);
+					}
+				}
+
+				.CopyRight {
+					order: 5;
+					align-self: center;
+
+					color: var(--c2);
+					font-size: 1rem;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 1.25rem;
+
+					@media (max-width: 631px) {
+						margin-top: 2rem;
+						width: 100%;
+						text-align: center;
+					}
+				}
+			}
+
+			.Left {
+				display: flex;
+				align-items: center;
+				gap: 1.1875rem;
+
+				@media (max-width: 631px) {
+					display: none;
+				}
+
+				.Icon {
+					width: 2.5rem;
+					height: 2.5rem;
+					border-radius: 50%;
+					background: var(--b3);
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					cursor: pointer;
+					transition: all 0.3s ease-in-out;
+
+					&:hover {
+						background: var(--b2);
+					}
+
+					svg {
+						width: 1.25rem;
+						height: 1.25rem;
+						color: var(--c2);
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,267 @@
+.galaxyBg {
+  background-image: url('../../assets/image/galaxy.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100vw;
+  height: 110vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+
+  @media (max-width:631px){
+    height: 80vh;
+  }
+
+  h2 {
+    text-align: center;
+    width: 50%;
+    color: white;
+    margin-bottom: 3rem;
+    margin-top: 4rem;
+    @media (max-width:631px){
+      margin-top: -10rem;
+      width: 100%;
+
+    }
+    span {
+      color: #f67222;
+    }
+  }
+
+  .orbitContainer {
+    position: relative;
+    width: 50rem; /* reduced to keep symmetry */
+    height: 50rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .centerCircle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 11rem;
+  height: 11rem;
+  background: white;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 2.5rem;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  text-align: center;
+
+  .textWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.2;
+
+    span {
+      background: linear-gradient(
+        270deg,
+        #ddd24c -6.87%,
+        #ee704a 21.72%,
+        #f53a8b 50.31%,
+        #7b40e4 78.91%,
+        #3d9bfc 107.5%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-fill-color: transparent;
+    }
+  }
+}
+
+  .outercircle{
+     width: 13rem; /* increased size */
+    height: 13rem;
+      background: radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(0, 0, 0, 0.8) 100%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(255, 105, 180, 0.833),
+      rgba(71, 61, 139, 0.744),
+      rgba(0, 191, 255, 0.595),
+      rgba(255, 166, 0, 0.577)
+    );
+    border-radius: 50%;
+  }
+
+  /* Orbit rings */
+  .orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: rotate 20s linear infinite;
+
+    .planet {
+      position: absolute;
+      top: -0.6rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 1.5rem;
+      height: 1.5rem;
+      background: #f67222;
+      border-radius: 50%;
+    }
+  }
+
+  /* Different orbit sizes & speeds */
+  .orbit1 {
+    width: 14rem;
+    height: 14rem;
+    animation-duration: 10s;
+  }
+
+  .orbit2 {
+    width: 20rem;
+    height: 20rem;
+    animation-duration: 15s;
+    .north{
+     
+      margin-top: -4rem;
+      margin-left: 5.5rem;
+
+    }
+    .south{
+     
+      margin-top: 13.5rem;
+      margin-left: 7.5rem;
+
+    }
+    .east{
+      margin-top: -15rem;
+      margin-left: -2.5rem;
+    }
+    .west{
+      margin-top: -5rem;
+      margin-left: 17.5rem;
+    }
+    .southeast{
+      margin-top: 3rem;
+      margin-left: 16rem;
+    }
+  }
+
+  .orbit3 {
+    width: 30rem;
+    height: 30rem;
+      overflow: visible;
+    animation-duration: 20s;
+    
+    .north2{
+      margin-top: 3rem;
+      margin-left: 3rem;
+
+    }
+    .northeast2{
+      margin-top: -5rem;
+      margin-left: 22rem;
+    }
+    .south2{
+      margin-top: 4rem;
+      margin-left: 12rem;
+    }
+    .east2{
+      margin-left:26rem;
+      margin-top: 16rem;
+    }
+    .west2{
+      margin-top: -3rem;
+    }
+  }
+
+  .orbit4 {
+    width: 40rem;
+    height: 40rem;
+    animation-duration: 25s;
+    .imageWrapper {
+  position: relative;
+  display: inline-block;
+
+  &:hover .infoBox {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+  }
+}
+
+.infoBox {
+  position: absolute;
+  top: 50%;
+  left: 70%; /* appear to the right of image */
+  transform: translateY(-50%) translateX(-10px);
+
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  z-index: 10;
+  font-size: 0.85rem;
+  
+  width: 14rem;
+  height: 15rem;
+  z-index: 100;
+}
+
+/* Optional: For boxes appearing to the left */
+.infoBoxLeft {
+  left: auto;
+  right: 110%;
+  transform: translateY(-50%) translateX(10px);
+  
+}
+
+    .north3{
+      margin-top: -4rem;
+      margin-left:15rem;
+    }
+    .east3{
+      margin-left: 36rem;
+      margin-top: -23rem;
+      
+    }
+    .south3{
+      margin-top: 25rem;
+
+      margin-left: 30rem;
+    }
+    .west3{
+      margin-top: 4rem;
+      margin-left: -16rem;
+    }
+    .southwest3{
+      margin-top: -26rem ;
+      margin-left: -16rem;
+
+    }
+  }
+
+  // @keyframes rotate {
+  //   from {
+  //     transform: translate(-50%, -50%) rotate(0deg);
+  //   }
+  //   to {
+  //     transform: translate(-50%, -50%) rotate(360deg);
+  //   }
+  // }
+}
